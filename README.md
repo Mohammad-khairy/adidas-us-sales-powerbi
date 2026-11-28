@@ -19,6 +19,14 @@ https://github.com/Mohammad-khairy/adidas-us-sales-powerbi/assets/demo.mp4
 
 The full walkthrough is also attached at [`demo.mp4`](demo.mp4).
 
+## The dashboard in motion
+
+<div align="center">
+  <img src="demo.gif" alt="Animated dashboard walkthrough" width="100%"/>
+</div>
+
+*Animated preview of the live dashboard - the full tour is in [demo.mp4](demo.mp4).*
+
 ## Page 1 - Executive Overview
 
 ![Executive Overview](page-1-executive-overview.jpg)
