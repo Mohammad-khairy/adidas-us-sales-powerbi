@@ -6,6 +6,13 @@
 
 An interactive Power BI report analyzing Adidas retail sales performance in the US market: what sells, where it sells, and through which retailers and channels. Built to give a sales leadership view of $900M in sales across products, regions, and partners.
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## Demo Video
 
 https://github.com/Mohammad-khairy/adidas-us-sales-powerbi/assets/demo.mp4
