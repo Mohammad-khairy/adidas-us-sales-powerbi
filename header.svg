@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-label="Adidas US Sales - Power BI dashboard header">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.6" stop-color="#0d0d0a"/>
+      <stop offset="1" stop-color="#171508"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a7416"/>
+      <stop offset="0.5" stop-color="#e6c62e"/>
+      <stop offset="1" stop-color="#f5dd55"/>
+    </linearGradient>
+    <style>
+      .ticker { animation: slide 14s linear infinite; }
+      @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-640px); } }
+      .stripe { animation: pulse 3.2s ease-in-out infinite; }
+      .st2 { animation-delay: 0.6s; }
+      .st3 { animation-delay: 1.2s; }
+      @keyframes pulse { 0%,100% { opacity: 0.75; } 50% { opacity: 1; } }
+      .dot { animation: blink 1.6s ease-in-out infinite; }
+      @keyframes blink { 0%,100% { opacity: 0.2; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="240" fill="url(#bg)"/>
+
+  <!-- three bold diagonal stripes, top-left -->
+  <g fill="url(#gold)">
+    <polygon class="stripe" points="0,0 300,0 180,66 0,66"/>
+    <polygon class="stripe st2" points="0,80 140,80 60,122 0,122" opacity="0.85"/>
+    <polygon class="stripe st3" points="0,136 60,136 20,164 0,164" opacity="0.7"/>
+  </g>
+  <!-- mirrored stripes, bottom-right -->
+  <g fill="url(#gold)">
+    <polygon class="stripe" points="1280,240 980,240 1100,174 1280,174"/>
+    <polygon class="stripe st2" points="1280,160 1140,160 1220,118 1280,118" opacity="0.85"/>
+    <polygon class="stripe st3" points="1280,104 1220,104 1260,76 1280,76" opacity="0.7"/>
+  </g>
+
+  <!-- title -->
+  <text x="330" y="88" font-family="Verdana, Arial, sans-serif" font-size="50" font-weight="bold" fill="#f5dd55" letter-spacing="1">ADIDAS US SALES</text>
+  <text x="332" y="122" font-family="Verdana, Arial, sans-serif" font-size="19" fill="#d8d8d0">Retail sales analytics in Power BI - products, regions, retailers and channels</text>
+
+  <!-- KPI chips -->
+  <g font-family="Verdana, Arial, sans-serif" font-size="15">
+    <rect x="332" y="142" width="150" height="36" rx="6" fill="#141310" stroke="#8a7416"/>
+    <text x="407" y="165" fill="#f5dd55" text-anchor="middle">$900M sales</text>
+    <rect x="494" y="142" width="150" height="36" rx="6" fill="#141310" stroke="#8a7416"/>
+    <text x="569" y="165" fill="#f5dd55" text-anchor="middle">$332M profit</text>
+    <rect x="656" y="142" width="170" height="36" rx="6" fill="#141310" stroke="#8a7416"/>
+    <text x="741" y="165" fill="#f5dd55" text-anchor="middle">2.48M units sold</text>
+  </g>
+
+  <!-- scrolling ticker -->
+  <rect x="0" y="196" width="1280" height="44" fill="#0a0a06"/>
+  <rect x="0" y="196" width="1280" height="2" fill="#8a7416"/>
+  <g class="ticker" font-family="Verdana, Arial, sans-serif" font-size="16" fill="#e6c62e">
+    <text x="20" y="224">WEST GEAR $243M</text>
+    <circle class="dot" cx="200" y="219" r="4" fill="#e6c62e"/>
+    <text x="230" y="224">FOOT LOCKER $220M</text>
+    <circle class="dot" cx="425" y="219" r="4" fill="#e6c62e"/>
+    <text x="455" y="224">JULY PEAK $95M</text>
+    <circle class="dot" cx="620" y="219" r="4" fill="#e6c62e"/>
+    <text x="660" y="224">WEST GEAR $243M</text>
+    <circle class="dot" cx="840" y="219" r="4" fill="#e6c62e"/>
+    <text x="870" y="224">FOOT LOCKER $220M</text>
+    <circle class="dot" cx="1065" y="219" r="4" fill="#e6c62e"/>
+    <text x="1095" y="224">JULY PEAK $95M</text>
+    <circle class="dot" cx="1260" y="219" r="4" fill="#e6c62e"/>
+  </g>
+</svg>
