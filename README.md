@@ -64,6 +64,7 @@ Where to push next: channels and retail partners.
 
 - **Power BI** report design: multi-page layout with a consistent dark/gold theme and navigation
 - **DAX** measures for KPIs, margins and channel shares
+- **Power Query** for data cleaning and shaping before modeling
 - **Combo charts, filled maps, pie and bar charts**, synchronized slicers across pages
 - **Data modeling** across retailer, product, region, date and sales-method dimensions
 
